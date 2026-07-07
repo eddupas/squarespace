@@ -1,0 +1,95 @@
+{
+  "generated_at": "2026-06-23T17:27:46",
+  "original_url": "https://www.eddupas.com/albums",
+  "title": "Music",
+  "headings": [
+    "Watch the Official Video – \"Box of Lonely Men\"",
+    "Previous Releases",
+    "*** New Album releases 10/24***",
+    "The Lonesome Side of Town",
+    "Tennessee Night",
+    "A GOOD AMERICAN LIFE",
+    "music"
+  ],
+  "albums": [
+    {
+      "title": "The Lonesome Side of Town",
+      "description": "Released in 2019, The Lonesome Side of Town is Ed Dupas’ third studio release.\n\n“When all is said and done, The Lonesome Side of Town is a collection of songs that bear witness to a time of tremendous personal change in my life. Its songs testify to both the steadfastness of love, as well as its departure. Hopefully, the record serves to communicate the lessons, the struggle, and the beauty to be found in all of it.” -Ed"
+    },
+    {
+      "title": "Tennessee Night",
+      "description": "Released in spring of 2017, Tennessee Night, is the result of three days tracking with producer Michael Crittenden at Mackinaw Harvest Studios in Grand Rapids, MI. The heart of the record was recorded live in July of 2016 in the midst of a summer heatwave.\n\n\"The latest ‘Tennessee Night’, banged out in 3 days and tracked live is an arse kicker of a record, 'garage country' at its finest, owning it is a measure of how cool you are, just saying.\" - Rudie Hayes, Americana UK"
+    },
+    {
+      "title": "A GOOD AMERICAN LIFE",
+      "description": "Named as one of the best country albums of 2015 by The Telegraph-UK , this debut record was independently released late May, 2015. A Good American Life was recorded/produced in Grand Rapids, MI by Michael Crittenden.\n\n\"Sonically, the album consistently retains a dusky hue, reminiscent of Nebraska-era Springsteen or early Red House Painters. Ed’s music is essentially acoustic at its core; the recordings include some accompaniment complete with flourishes of overdriven, midwestern guitar shapes and pedal steel over top spare and sure drumming, while the occasional harmonica embellishes the quintessentially American folk sense of these tunes. Ed’s baritone vocals retain an easy, warm, and melodic tone, his lyrics refreshingly well articulated with just a touch of sardonic wit beneath the heartfelt and at times aching delivery.\" - National Country Review\n\n\" … Songs that could or should have come from the pens of Springsteen, Kristofferson or more recently Sturgill Simpson....\" - No Depression"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://images.squarespace-cdn.com/content/v1/547ce7f7e4b01e59d39c69b4/a5d42525-2767-452a-a2a7-4821925180d0/Codename+California+sml.jpg",
+      "caption": "",
+      "local_path": "images/a5d42525-2767-452a-a2a7-4821925180d0_Codename_California_sml.jpg"
+    }
+  ],
+  "image_count": 1,
+  "links": [
+    {
+      "text": "Get Merch & CDs",
+      "url": "https://eddupas.bandcamp.com/"
+    },
+    {
+      "text": "Rudie Hayes, Americana UK",
+      "url": "http://americana-uk.com/interview-ed-dupas"
+    },
+    {
+      "text": "The Telegraph-UK",
+      "url": "http://www.telegraph.co.uk/music/what-to-listen-to/best-country-music-albums-of-2015/"
+    },
+    {
+      "text": "National Country Review",
+      "url": "http://www.nationalcountryreview.com/album-review/a-good-american-life-ed-dupas/"
+    },
+    {
+      "text": "No Depression",
+      "url": "http://nodepression.com/album-review/ed-dupas-good-american-life"
+    }
+  ],
+  "embeds": [
+    {
+      "type": "soundcloud",
+      "url": "https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Fplaylists%2F819855705&show_artwork=true&callback=YUI.Env.JSONP.yui_3_17_2_1_1562332922417_1090529&secret_token=s-G2pTt&wmode=opaque"
+    },
+    {
+      "type": "soundcloud",
+      "url": "https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Fplaylists%2F308520323&show_artwork=true&callback=YUI.Env.JSONP.yui_3_17_2_1_1489862317448_201160&wmode=opaque"
+    },
+    {
+      "type": "soundcloud",
+      "url": "https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fapi.soundcloud.com%2Fplaylists%2F308512173&show_artwork=true&callback=YUI.Env.JSONP.yui_3_17_2_1_1520522904259_6232&secret_token=s-EZeWU&wmode=opaque"
+    },
+    {
+      "type": "youtube",
+      "url": "https://www.youtube.com/embed/JWAGbRPTves?feature=oembed"
+    }
+  ],
+  "press_quotes": [
+    {
+      "quote": "Codename California became an exercise in rediscovering my musical voice, reconnecting to authenticity, and finding my way back to the center—to the eye of the storm, the only place in this reality capable of offering us peace. The journey is lifelong, and the destination imagined, I know. But life feels lighter now, and there’s a quiet excitement in me about what might come next. I truly hope you enjoy listening to Codename California as much as I enjoyed making it.",
+      "source": ""
+    },
+    {
+      "quote": "The latest ‘Tennessee Night’, banged out in 3 days and tracked live is an arse kicker of a record, 'garage country' at its finest, owning it is a measure of how cool you are, just saying.\" - Rudie Hayes, Americana UK",
+      "source": "Rudie Hayes, Americana UK"
+    },
+    {
+      "quote": "Best Country Music Albums of 2015 - The Telegraph-UK",
+      "source": "The Telegraph-UK"
+    }
+  ],
+  "contact_info": {
+    "emails": [],
+    "phones": []
+  },
+  "social_links": []
+}
